@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel Henrique | Systems, Networks & Security</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <button id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">⚔ SAMUEL</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content reveal">
+                <p class="hero-greeting">Olá, eu sou</p>
+                <h1 class="hero-title">Samuel Henrique</h1>
+                <h2 class="hero-subtitle">Systems, Networks & Security</h2>
+                <p class="hero-description">
+                    Estudante de Tecnologia da Informação focado em Linux, infraestrutura, redes de computadores, segurança da informação e desenvolvimento web.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+                    <a href="#contato" class="btn btn-secondary">Entrar em Contacto</a>
+                </div>
+            </div>
+            
+            <div class="hero-illustration reveal">
+                <div class="samurai-art-wrapper">
+                    <svg viewBox="0 0 500 500" class="samurai-svg" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
+                                <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="cyberPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#A78BFA"/>
+                                <stop offset="100%" stop-color="#7C3AED"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="250" cy="200" r="130" fill="url(#moonGlow)"/>
+                        <circle cx="250" cy="200" r="85" fill="#1E293B"/>
+                        <path d="M 150,200 L 220,200 L 250,240" stroke="#A78BFA" stroke-width="1.5" fill="none" opacity="0.4" stroke-dasharray="5 3"/>
+                        <path d="M 350,200 L 280,200 L 250,240" stroke="#A78BFA" stroke-width="1.5" fill="none" opacity="0.4" stroke-dasharray="5 3"/>
+                        <circle cx="150" cy="200" r="4" fill="#A78BFA" opacity="0.6"/>
+                        <circle cx="350" cy="200" r="4" fill="#A78BFA" opacity="0.6"/>
+                        <path d="M 160,450 C 160,390 200,350 250,350 C 300,350 340,390 340,450 Z" fill="url(#cyberPurple)"/>
+                        <path d="M 210,320 C 210,260 290,260 290,320 C 290,335 210,335 210,320 Z" fill="#7C3AED"/>
+                        <polygon points="250,270 230,220 245,260" fill="#C4B5FD"/>
+                        <polygon points="250,270 270,220 255,260" fill="#C4B5FD"/>
+                        <path d="M 235,310 L 245,312" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 265,310 L 255,312" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre sections-padding">
+        <div class="container container-grid">
+            <div class="sobre-imagem reveal">
+                <div class="avatar-box">
+                    <div class="avatar-mesh"></div>
+                    <span class="avatar-icon">⚔</span>
+                </div>
+            </div>
+            <div class="sobre-texto reveal">
+                <h2 class="section-title">Sobre Mim</h2>
+                <p>Estudante de Tecnologia da Informação com interesse em Linux, infraestrutura, redes de computadores, segurança da informação e desenvolvimento web.</p>
+                <p>Possuo experiência prática com instalação e configuração de distribuições Linux, utilização de imagens ISO, criação de pendrives bootáveis, formatação de computadores e administração básica através do terminal Linux.</p>
+                <p>Atualmente utilizo distribuições como <strong>Manjaro Linux</strong> e <strong>Zorin OS</strong> para aprimorar meus conhecimentos em sistemas operacionais, gerenciamento de pacotes e virtualização utilizando VirtualBox.</p>
+                <p>Também desenvolvo conhecimentos em redes de computadores, protocolos TCP/IP, análise de conectividade e ferramentas voltadas à segurança da informação como Wireshark, Nmap e ambientes de laboratório para testes e aprendizado.</p>
+                <p>Meu objetivo é construir uma carreira sólida na área de tecnologia, unindo infraestrutura, segurança e desenvolvimento de soluções modernas para web.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades sections-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Minhas Habilidades</h2>
+            
+            <div class="skills-grid">
+                <div class="skills-category reveal">
+                    <h3>Sistemas Operacionais e Infraestrutura</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Linux (Manjaro e Zorin OS)</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Terminal Linux (Bash)</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Instalação de Distribuições Linux</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Download e Uso de ISO</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Criação de Pendrive Bootável</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Formatação de Computadores</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Gerenciamento de Pacotes (Pacman, Pamac e APT)</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>VirtualBox</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3>Redes de Computadores</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Modelo TCP/IP</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>TCP e UDP</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Intranet e Extranet</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>VPN</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Análise de Redes</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Diagnóstico de Conectividade e Portas</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3>Segurança da Informação</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Wireshark</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Nmap</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Ncat <small>(em aprendizado)</small></span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Firewall</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Metasploitable</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>John the Ripper <small>(conceitos e lab)</small></span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3>Programação e Ferramentas</h3>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML5</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CSS3</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Git / GitHub</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python <small>(em aprendizado)</small></span><span>50%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio sections-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Projetos Recentes</h2>
+            <div class="portfolio-grid">
+                
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-lamp">
+                        <div class="glow-point"></div>
+                        <span class="tech-badge-icon">💡</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JavaScript</span>
+                        <h3 class="card-project-title">Controle de Lâmpada</h3>
+                        <p class="card-description">Projeto desenvolvido para praticar manipulação do DOM utilizando JavaScript. O sistema permite controlar visualmente o estado de uma lâmpada através de eventos.</p>
+                        <a href="projetos/controle-lampada/index.html" target="_blank" class="btn-link">Ver Projeto Real ↗</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-tasks">
+                        <div class="binary-overlay">01101 10100</div>
+                        <span class="tech-badge-icon">📝</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JavaScript</span>
+                        <h3 class="card-project-title">Lista de Tarefas</h3>
+                        <p class="card-description">Aplicação para gestão otimizada de tarefas diárias, utilizando a criação estruturada e remoção de nós dinâmicos em JS.</p>
+                        <a href="projetos/lista-tarefas/index.html" target="_blank" class="btn-link">Ver Projeto Real ↗</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-calc">
+                        <div class="terminal-prompt">[samuel@security ~]$ calc</div>
+                        <span class="tech-badge-icon">🧮</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JS • Bootstrap</span>
+                        <h3 class="card-project-title">Calculadora Web</h3>
+                        <p class="card-description">Calculadora funcional completa estruturada com captura de eventos de teclado e aplicação refinada de lógica de algoritmos.</p>
+                        <a href="projetos/calculadora/index.html" target="_blank" class="btn-link">Ver Projeto Real ↗</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-tasks" style="background: linear-gradient(135deg, #2c0246 0%, #7b01f6 100%);">
+                        <div class="binary-overlay" style="opacity: 0.15;">ODD EVEN ODD EVEN</div>
+                        <span class="tech-badge-icon">🎲</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JavaScript</span>
+                        <h3 class="card-project-title">Par ou Ímpar</h3>
+                        <p class="card-description">Jogo interativo desenvolvido contra o computador utilizando estruturas condicionais matemáticas, manipulação de inputs e geração de números aleatórios.</p>
+                        <a href="projetos/atividade_lista_tarefas/index.html" target="_blank" class="btn-link">Ver Projeto Real ↗</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-destino">
+                        <div class="grid-radar"></div>
+                        <span class="tech-badge-icon">✈</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JavaScript</span>
+                        <h3 class="card-project-title">Destino Único</h3>
+                        <p class="card-description">Landing page institutional moderna focada estritamente em técnicas avançadas de responsividade e UX.</p>
+                        <a href="https://github.com/Samuelhenriquereseg" target="_blank" class="btn-link">Ver Repositório ↗</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal">
+                    <div class="card-cover layout-portfolio">
+                        <div class="hex-grid"></div>
+                        <span class="tech-badge-icon">⚔</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-techs">HTML • CSS • JavaScript</span>
+                        <h3 class="card-project-title">Portfólio Pessoal</h3>
+                        <p class="card-description">Projeto institucional criado para apresentar habilidades, projetos e objetivos profissionais sob o conceito Shadow Samurai.</p>
+                        <a href="#" class="btn-link">Você está aqui ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato sections-padding bg-alt">
+        <div class="container container-grid">
+            <div class="contato-info reveal">
+                <h2 class="section-title">Contatar o Clã</h2>
+                <p class="contato-subtext">Gostou do meu perfil técnico ou quer estruturar um laboratório de testes em conjunto? Envie uma mensagem.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div class="info-details">
+                            <h4>Localização</h4>
+                            <p>Aracaju - SE, Brasil</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">✉</span>
+                        <div class="info-details">
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:samuel135henrique@gmail.com">samuel135henrique@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🐙</span>
+                        <div class="info-details">
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/Samuelhenriquereseg" target="_blank">github.com/Samuelhenriquereseg</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div class="info-details">
+                            <h4>Telefone / WhatsApp</h4>
+                            <p><a href="https://wa.me/557998403474" target="_blank">(79) 98403-474</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contato-formulario reveal">
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome ou empresa">
+                        <span class="error-message" id="errorNome">O nome é obrigatório.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu-email@dominio.com">
+                        <span class="error-message" id="errorEmail">Insira um e-mail válido.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva a sua proposta ou projeto..."></textarea>
+                        <span class="error-message" id="errorMensagem">A mensagem não pode estar vazia.</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                    <div class="success-alert" id="successAlert">✓ Mensagem transmitida com sucesso!</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="localizacao sections-padding">
+        <div class="container reveal">
+            <h2 class="section-title text-center">Base de Operações</h2>
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Aracaju%20-%20SE&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">⚔⚔</span>
+                <p class="footer-slogan">Linux • Redes • Segurança</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/Samuelhenriquereseg" target="_blank">GitHub</a>
+                <a href="mailto:samuel135henrique@gmail.com">E-mail</a>
+            </div>
+            <p class="footer-copy">© 2026 Samuel Henrique. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
